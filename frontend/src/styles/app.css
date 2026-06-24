@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --text-2xs: 11px;   /* 装饰：kbd / 角标 / 计数 chip / 进度单元 */
+  --text-xs:  12px;   /* 次要：字段 label、h2 副标题、按钮小号、hint */
+  --text-sm:  13px;   /* body 基线：默认正文、h2 标题、按钮中号、输入框 */
+  --text-md:  14px;   /* 强调：副标题、Hero sub 替代、Settings desc */
+  --text-lg:  15px;   /* 强 body：用户输入 textarea */
+  --text-xl:  16px;   /* 大标题（预留给将来扩展） */
+  --text-2xl: 20px;   /* 页面级 h1（App.svelte 画廊标题） */
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light dark;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-feature-settings: 'cv11', 'ss01', 'ss03';
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+
+  /* ---------- Light tokens — pure neutral zinc system ---------- */
+  --bg: #ffffff;
+  --bg-muted: #fafafa;
+  --surface: #ffffff;
+  --border: #e4e4e7;
+  --border-subtle: #f4f4f5;
+  --fg: #18181b;
+  --fg-muted: #71717a;
+  --fg-subtle: #a1a1aa;
+  /* Brand token — neutral zinc so the primary CTA reads as a flat black
+     action button. The previous indigo accent was a strong visual cue that
+     screamed "AI-generated marketing page"; black on white is the default
+     commercial idiom and lets the per-provider stripe in
+     PROVIDER_ACCENT carry the only chromatic differentiation. */
+  --accent: #18181b;
+  --accent-hover: #27272a;
+  --accent-fg: #ffffff;
+  --ring: rgb(24 24 27 / 0.18);
+
+  /* Motion easings — used by transition-timing-function in components */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+:where(.dark) {
+  --bg: #09090b;
+  --bg-muted: #0c0c0e;
+  --surface: #0f0f12;
+  --border: #1f1f23;
+  --border-subtle: #18181b;
+  --fg: #fafafa;
+  --fg-muted: #a1a1aa;
+  --fg-subtle: #52525b;
+  --accent: #fafafa;
+  --accent-hover: #e4e4e7;
+  --accent-fg: #0f0f12;
+  --ring: rgb(250 250 250 / 0.20);
+}
+
+html, body { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+
+/* Refined scrollbar — slim, hover-aware, themed for both modes */
+* { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--fg-subtle) 40%, transparent);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--fg-muted) 70%, transparent);
+  background-clip: padding-box;
+  border: 2px solid transparent;
+}
+
+/* ---------- Shared motion primitives ---------- */
+
+/* Subtle appear — used on tab/section change. */
+@keyframes appear-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.appear-up { animation: appear-up 320ms var(--ease-out-expo) both; }
+
+/* Smooth spinner — replaces Tailwind's default `animate-spin` on loader
+   icons. Slightly slower (1100ms vs 1000ms) and strictly linear so the
+   rotation feels deliberate and never appears to "skip" on retina
+   refreshes during long-running submits. */
+@keyframes spin-smooth {
+  to { transform: rotate(360deg); }
+}
+.spin-smooth { animation: spin-smooth 1100ms linear infinite; }
+
+/* Scale-spring — one-shot scale pop used on success. Slightly overshoots
+   then settles so the success state feels "alive" without being noisy. */
+@keyframes scale-spring {
+  0%   { transform: scale(0.85); opacity: 0.6; }
+  35%  { transform: scale(1.08); opacity: 1; }
+  70%  { transform: scale(0.98); opacity: 1; }
+  100% { transform: scale(1);    opacity: 1; }
+}
+.scale-spring { animation: scale-spring 600ms var(--ease-spring); }
+
+/* shake-x — one-shot horizontal shake used on error to draw the eye
+   to the retry CTA. Subtle (4px amplitude) so it never reads as
+   "aggressive" or disrupts nearby layout. */
+@keyframes shake-x {
+  0%, 100% { transform: translateX(0); }
+  20%      { transform: translateX(-4px); }
+  40%      { transform: translateX(4px); }
+  60%      { transform: translateX(-3px); }
+  80%      { transform: translateX(2px); }
+}
+.shake-x { animation: shake-x 450ms var(--ease-spring); }
+
+/* progress-pulse — used on indeterminate progress strips (e.g. the
+   brand-glow bar on the single-image running state). 1.6s cycle,
+   ease-out, infinite. */
+@keyframes progress-pulse {
+  0%   { opacity: 0.55; transform: translateX(-2%); }
+  50%  { opacity: 1;    transform: translateX(0%); }
+  100% { opacity: 0.55; transform: translateX(2%); }
+}
+.progress-pulse { animation: progress-pulse 1.6s ease-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .appear-up,
+  .spin-smooth,
+  .scale-spring,
+  .shake-x,
+  .progress-pulse { animation: none !important; }
+}
+
+/* ---------- Brand button (the primary CTA) ---------- */
+/* Solid accent background — the previous multi-stop gradient + lift +
+   shimmer all read as "AI-generated". Plain solid + focus ring only. */
+.btn-brand {
+  background: var(--accent);
+  color: var(--accent-fg);
+  transition: background-color 150ms ease-out;
+}
+.btn-brand:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+.btn-brand:active:not(:disabled) {
+  filter: brightness(0.97);
+}
+.btn-brand:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+

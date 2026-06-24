@@ -1,0 +1,25 @@
+# CODEOWNERS — 自动给以下路径指派 reviewer
+# 见 https://docs.github.com/zh/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owners for everything
+*                        @<maintainer-handle>
+
+# Frontend (Svelte 5)
+/frontend/                @<maintainer-handle>
+*.svelte                  @<maintainer-handle>
+*.css                     @<maintainer-handle>
+
+# Backend
+/api.py                   @<maintainer-handle>
+/generate_images.py       @<maintainer-handle>
+/hourly_gpt_image_workflow.py @<maintainer-handle>
+/webui.py                 @<maintainer-handle>
+
+# CI / infra
+/.github/                 @<maintainer-handle>
+/requirements.txt         @<maintainer-handle>
+/package.json             @<maintainer-handle>
+
+# 文档
+/docs/                    @<maintainer-handle>
+/*.md                     @<maintainer-handle>

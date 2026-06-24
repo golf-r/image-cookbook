@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+  <style>
+    .box     { stroke: #71717a; stroke-width: 1.5; rx: 8; }
+    .lbl     { fill: #18181b; font-weight: 600; font-size: 14px; }
+    .sub     { fill: #71717a; font-size: 11.5px; }
+    .arrow   { stroke: #a1a1aa; stroke-width: 1.5; fill: none; marker-end: url(#tri); }
+    .arrow-ws { stroke: #2563eb; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; marker-end: url(#tri-blue); }
+    .ws-label { fill: #2563eb; font-size: 10.5px; font-family: ui-monospace, monospace; }
+    .kernel  { fill: #fef3c7; }
+    .source  { fill: #e0e7ff; }
+    .surface { fill: #fafafa; }
+  </style>
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a1a1aa"/>
+    </marker>
+    <marker id="tri-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Top: prompt JSON source -->
+  <rect class="box source" x="270" y="20" width="180" height="70" rx="8" ry="8"/>
+  <text class="lbl" x="360" y="48" text-anchor="middle">prompt JSON</text>
+  <text class="sub" x="360" y="68" text-anchor="middle">(structured, 5-axis schema)</text>
+
+  <!-- Fan down to two surfaces -->
+  <path class="arrow" d="M 320 90 L 180 165"/>
+  <path class="arrow" d="M 400 90 L 540 165"/>
+
+  <!-- Two consumer surfaces -->
+  <rect class="box surface" x="60"  y="170" width="240" height="80" rx="8" ry="8"/>
+  <text class="lbl" x="180" y="200" text-anchor="middle">CLI</text>
+  <text class="sub" x="180" y="222" text-anchor="middle">generate_images.py</text>
+  <text class="sub" x="180" y="240" text-anchor="middle">batch · CI · cron · scripted runs</text>
+
+  <rect class="box surface" x="420" y="170" width="240" height="80" rx="8" ry="8"/>
+  <text class="lbl" x="540" y="200" text-anchor="middle">FastAPI + WebSocket</text>
+  <text class="sub" x="540" y="222" text-anchor="middle">api.py</text>
+  <text class="sub" x="540" y="240" text-anchor="middle">ws://host/ws/tasks/&lt;id&gt;</text>
+
+  <!-- Both feed the shared kernel -->
+  <path class="arrow" d="M 180 250 L 280 305"/>
+  <path class="arrow" d="M 540 250 L 440 305"/>
+
+  <!-- Shared kernel -->
+  <rect class="box kernel" x="160" y="310" width="400" height="80" rx="8" ry="8"/>
+  <text class="lbl" x="360" y="338" text-anchor="middle">shared kernel</text>
+  <text class="sub" x="360" y="358" text-anchor="middle">batch · retry/backoff · OpenAI image API call</text>
+  <text class="sub" x="360" y="376" text-anchor="middle">writes results.jsonl · streams progress events</text>
+
+  <!-- WebSocket dashed feedback to the Svelte client -->
+  <path class="arrow-ws" d="M 480 310 Q 600 270 590 235"/>
+  <text class="ws-label" x="600" y="290" text-anchor="middle">progress events</text>
+
+  <!-- Svelte client below -->
+  <path class="arrow" d="M 360 390 L 360 420"/>
+  <rect class="box surface" x="240" y="420" width="240" height="50" rx="8" ry="8"/>
+  <text class="lbl" x="360" y="442" text-anchor="middle">Svelte 5 PWA</text>
+  <text class="sub" x="360" y="460" text-anchor="middle">frontend/ · gzip &lt;100KB · installable</text>
+</svg>

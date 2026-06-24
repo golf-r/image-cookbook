@@ -1,0 +1,20 @@
+# Core HTTP client (stdlib urllib is used directly; no third-party HTTP needed)
+# but we keep these for forward-compat with a future httpx migration.
+
+# Gradio single-page WebUI
+gradio>=5.0,<7.0
+
+# FastAPI backend (api.py)
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.27,<1.0
+
+# Request/response models
+pydantic>=2.5,<3.0
+
+# WebSocket support for /ws/tasks/{id}
+websockets>=12,<15
+
+# Image post-processing (resize to requested size when upstream returns
+# a different one). Optional at import time — process_item falls back to
+# "no resize" if PIL is missing.
+Pillow>=10.0,<12.0

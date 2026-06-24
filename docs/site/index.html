@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>imgTest · 批量图片生成控制台</title>
+  <meta name="description" content="GPT-IMAGE-2 批量出图、结构化 Prompt 工程、PWA 控制台。" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <style>
+    :root { --bg: #0f172a; --fg: #f8fafc; --muted: #94a3b8; --accent: #60a5fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--fg); min-height: 100vh; line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 64px 24px 96px; }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 0 0 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.5rem; margin: 48px 0 16px; }
+    p, li { color: #cbd5e1; }
+    .tagline { color: var(--muted); font-size: 1.1rem; }
+    .cta { display: inline-block; margin-top: 24px; padding: 12px 24px; background: var(--accent); color: var(--bg); border-radius: 8px; text-decoration: none; font-weight: 600; }
+    .cta:hover { background: #93c5fd; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card { padding: 20px; border-radius: 12px; background: #1e293b; border: 1px solid #334155; }
+    .card h3 { margin: 0 0 8px; font-size: 1rem; }
+    pre { background: #1e293b; padding: 16px; border-radius: 8px; overflow-x: auto; font-size: 0.85rem; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .badge { padding: 4px 10px; border-radius: 999px; background: #1e293b; color: var(--accent); font-size: 0.8rem; border: 1px solid #334155; }
+    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid #334155; color: var(--muted); font-size: 0.9rem; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>批量图片生成 · imgTest</h1>
+    <p class="tagline">围绕 GPT-IMAGE-2 写实人像生成的全套工作流：结构化 Prompt、批量出图、实时进度、可视化控制台、可定时的小时级任务。</p>
+    <div class="badges">
+      <span class="badge">Python 3.10+</span>
+      <span class="badge">Svelte 5</span>
+      <span class="badge">PWA</span>
+      <span class="badge">WebSocket</span>
+      <span class="badge">MIT</span>
+    </div>
+    <a class="cta" href="https://github.com/YOURNAME/imgTest">在 GitHub 查看 →</a>
+
+    <h2>特性</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>📐 结构化 Prompt</h3>
+        <p>16 章方法论，从 identity_lock 到 constraints，告别堆形容词。</p>
+      </div>
+      <div class="card">
+        <h3>🚀 批量出图</h3>
+        <p>串/并行、重试、b64/URL 双模式、参考图一致性。</p>
+      </div>
+      <div class="card">
+        <h3>🖥 三种界面</h3>
+        <p>CLI / Gradio / Svelte 5 PWA — 任意切换。</p>
+      </div>
+      <div class="card">
+        <h3>⏰ 小时级调度</h3>
+        <p>自动灵感词 → 50 条结构化 prompt → 出图归档。</p>
+      </div>
+    </div>
+
+    <h2>30 秒上手</h2>
+<pre><code>git clone https://github.com/&lt;owner&gt;/&lt;repo&gt;.git
+cd imgTest
+python -m venv .venv &amp;&amp; .venv/Scripts/activate
+pip install -r requirements.txt
+export IMAGE_API_KEY=sk-...
+python hourly_gpt_image_workflow.py --prompt-only</code></pre>
+
+    <footer>
+      <p>这是 GitHub Pages 上的静态 demo。要跑真实出图请 clone 仓库到本地。</p>
+    </footer>
+  </div>
+</body>
+</html>

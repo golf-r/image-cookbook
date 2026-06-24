@@ -1,0 +1,158 @@
+[
+  {
+    "id": "portrait-softlight",
+    "category": "人像",
+    "title": "柔光人像",
+    "description": "暖色调 + 浅景深 + 柔焦氛围",
+    "prompt": "A soft-focus portrait of a young woman, golden hour backlight, shallow depth of field, 85mm lens, gentle bokeh, warm color palette, photorealistic, natural skin texture",
+    "preview": {
+      "imageUrl": "/templates/portrait-softlight.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "柔光人像"
+    }
+  },
+  {
+    "id": "portrait-cyber",
+    "category": "人像",
+    "title": "赛博人像",
+    "description": "霓虹 + 冷色调 + 未来感",
+    "prompt": "A futuristic cyberpunk portrait of a young man, neon pink and cyan rim lights, dark background, holographic HUD overlay, detailed cybernetic implants, cinematic lighting, 8k",
+    "preview": {
+      "imageUrl": "/templates/portrait-cyber.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "赛博人像"
+    }
+  },
+  {
+    "id": "scene-city-rain",
+    "category": "场景",
+    "title": "雨夜街景",
+    "description": "霓虹反射 + 湿润路面 + 氛围感",
+    "prompt": "A rainy city street at night, glowing neon signs reflecting on wet asphalt, steam rising from manholes, lone figure with umbrella, cinematic, blade runner mood, photorealistic",
+    "preview": {
+      "imageUrl": "/templates/scene-city-rain.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "雨夜街景"
+    }
+  },
+  {
+    "id": "scene-mountains",
+    "category": "场景",
+    "title": "雪山日出",
+    "description": "壮阔 + 晨光 + 体积云",
+    "prompt": "Snow-capped mountain peaks at sunrise, volumetric clouds, golden light kissing the ridges, alpine lake in the foreground reflecting the sky, dramatic landscape photography, 8k",
+    "preview": {
+      "imageUrl": "/templates/scene-mountains.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "雪山日出"
+    }
+  },
+  {
+    "id": "scene-cafe",
+    "category": "场景",
+    "title": "咖啡馆一角",
+    "description": "暖光 + 木质 + 生活感",
+    "prompt": "A cozy corner of an independent coffee shop, warm pendant lights, exposed brick wall, wooden tables with steaming cups, soft bokeh of patrons in the background, lifestyle photography",
+    "preview": {
+      "imageUrl": "/templates/scene-cafe.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "咖啡馆一角"
+    }
+  },
+  {
+    "id": "product-skincare",
+    "category": "商品",
+    "title": "护肤品极简",
+    "description": "白底 + 柔光 + 商业感",
+    "prompt": "Minimalist product photography of a luxury skincare bottle on a soft white marble surface, soft studio lighting, subtle shadows, water droplets on the bottle, high-end commercial style, 8k",
+    "preview": {
+      "imageUrl": "/templates/product-skincare.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "护肤品极简"
+    }
+  },
+  {
+    "id": "product-sneaker",
+    "category": "商品",
+    "title": "球鞋悬浮",
+    "description": "动态 + 色彩 + 运动感",
+    "prompt": "A floating sneaker in mid-air, dynamic angle, vibrant gradient background, motion blur particles, sporty commercial photography, sharp detail, 8k",
+    "preview": {
+      "imageUrl": "/templates/product-sneaker.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "球鞋悬浮"
+    }
+  },
+  {
+    "id": "style-oilpaint",
+    "category": "风格",
+    "title": "油画肖像",
+    "description": "厚涂笔触 + 古典光影",
+    "prompt": "An oil painting portrait in the style of John Singer Sargent, thick impasto brushstrokes, classical chiaroscuro lighting, rich warm tones, museum-quality canvas texture",
+    "preview": {
+      "imageUrl": "/templates/style-oilpaint.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "油画肖像"
+    }
+  },
+  {
+    "id": "style-anime",
+    "category": "风格",
+    "title": "日系动画",
+    "description": "清新 + 二分光 + 高饱和",
+    "prompt": "Anime style illustration of a school girl walking under cherry blossom trees, soft pastel colors, dappled sunlight, Makoto Shinkai inspired, detailed cel shading, 4k",
+    "preview": {
+      "imageUrl": "/templates/style-anime.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "日系动画"
+    }
+  },
+  {
+    "id": "style-3d-render",
+    "category": "风格",
+    "title": "皮克斯 3D",
+    "description": "圆润 + 糖果色 + 角色感",
+    "prompt": "3D rendered character in Pixar style, cute round shapes, vibrant candy color palette, soft global illumination, subsurface scattering on skin, charming expression, 4k",
+    "preview": {
+      "imageUrl": "/templates/style-3d-render.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "皮克斯 3D"
+    }
+  },
+  {
+    "id": "abstract-fluid",
+    "category": "抽象",
+    "title": "流体色彩",
+    "description": "流动 + 高饱和 + 抽象感",
+    "prompt": "Abstract fluid art, swirling pools of magenta and teal ink dispersing in water, high-speed photography, vivid colors, organic shapes, 8k",
+    "preview": {
+      "imageUrl": "/templates/abstract-fluid.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "流体色彩"
+    }
+  },
+  {
+    "id": "abstract-architecture",
+    "category": "抽象",
+    "title": "极简建筑",
+    "description": "几何 + 留白 + 高级感",
+    "prompt": "Minimalist architectural photograph, a single concrete arch against a clear sky, strong geometric composition, long shadows at golden hour, restrained color palette, contemplative mood",
+    "preview": {
+      "imageUrl": "/templates/abstract-architecture.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "极简建筑"
+    }
+  }
+]

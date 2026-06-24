@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+  <style>
+    .box  { fill: #fafafa; stroke: #71717a; stroke-width: 1.5; rx: 8; }
+    .lbl  { fill: #18181b; font-weight: 600; font-size: 14px; }
+    .sub  { fill: #71717a; font-size: 11.5px; }
+    .arrow { stroke: #a1a1aa; stroke-width: 1.5; fill: none; marker-end: url(#tri); }
+    .image-emoji { font-size: 36px; }
+  </style>
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a1a1aa"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1: identity_lock (left) + scene_pack (right) -->
+  <rect class="box" x="40"  y="20"  width="280" height="100" rx="8" ry="8"/>
+  <text class="lbl" x="60"  y="46">identity_lock</text>
+  <text class="sub" x="60"  y="70">· input_fidelity: "high"</text>
+  <text class="sub" x="60"  y="87">· face_consistency: "strict"</text>
+  <text class="sub" x="60"  y="104">· negative_drift guards</text>
+
+  <rect class="box" x="400" y="20"  width="280" height="100" rx="8" ry="8"/>
+  <text class="lbl" x="420" y="46">scene_pack</text>
+  <text class="sub" x="420" y="70">· location · season · time_of_day</text>
+  <text class="sub" x="420" y="87">· wardrobe · props</text>
+  <text class="sub" x="420" y="104">· one slot, no overlap with negs</text>
+
+  <!-- merge arrows down to micro_details -->
+  <path class="arrow" d="M 180 120 L 280 165"/>
+  <path class="arrow" d="M 540 120 L 440 165"/>
+
+  <!-- Row 2: micro_details -->
+  <rect class="box" x="220" y="170" width="280" height="70" rx="8" ry="8"/>
+  <text class="lbl" x="240" y="196">micro_details</text>
+  <text class="sub" x="240" y="220">· 8 sub-fields: hands · pose · gaze · expression …</text>
+
+  <!-- arrow down -->
+  <path class="arrow" d="M 360 240 L 360 275"/>
+
+  <!-- Row 3: lighting_physics -->
+  <rect class="box" x="220" y="280" width="280" height="70" rx="8" ry="8"/>
+  <text class="lbl" x="240" y="306">lighting_physics</text>
+  <text class="sub" x="240" y="330">· key + fill · color temp · soft / harsh</text>
+
+  <!-- arrow down -->
+  <path class="arrow" d="M 360 350 L 360 385"/>
+
+  <!-- Row 4: negative_prompt -->
+  <rect class="box" x="220" y="390" width="280" height="70" rx="8" ry="8"/>
+  <text class="lbl" x="240" y="416">negative_prompt</text>
+  <text class="sub" x="240" y="440">· constraints · disallow drift back into noise</text>
+
+  <!-- arrow down -->
+  <path class="arrow" d="M 360 460 L 360 490"/>
+
+  <!-- final: image -->
+  <text class="image-emoji" x="360" y="525" text-anchor="middle">📸</text>
+</svg>

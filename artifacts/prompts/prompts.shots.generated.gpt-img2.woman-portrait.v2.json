@@ -1,0 +1,618 @@
+{
+  "character_profile": "28岁斯拉夫普通女性，非网红感、非模特脸，自然清秀耐看，淡到几乎看不出的日常妆；黑色或深棕自然长发/中长发，带少量碎发与真实发丝层次，鹅蛋脸或柔和圆脸，轻微真人面部不对称；眼神清澈平和，鼻唇自然，五官协调不过度精修；健康白皙到自然小麦色皮肤均可，保留毛孔、细小绒毛、少量瑕疵与真实肤色变化，拒绝塑胶磨皮和AI假脸；身材自然真实，体态松弛，气质安静、温柔、独立、生活化；五官、发型、肤色、体态在同一系列内保持一致。",
+  "style_profile": "高星 GPT-IMG-2 / GPT Image 2 女人写真提示词风格：soft airy 35mm portrait、Fujifilm Pro 400H / Kodak Gold 200 胶片色彩、自然窗光、阴天漫射光、手机直出、真实皮肤纹理、低对比、轻微胶片颗粒、生活化轻写真；画面像朋友用相机或手机随手拍到的高级但真实的女性写真，不是影楼大片。",
+  "negative_prompt": "过度磨皮、塑胶假肤、AI蜡像脸、网红脸、蛇精脸、夸张大眼、完美对称五官、浓重影楼妆、廉价写真馆背景、婚纱摄影棚质感、过度性感化、暴露服装、挑逗姿势、标准摆拍笑容、商业广告精修、电影感夸张打光、过度虚化背景、水印、乱码文字、合成违和感、大面积背影、纯侧脸、五官遮挡、低头遮眼、手部变形、手指数量异常、肢体比例异常。 避免过度AI感、假胶片滤镜、皮肤蜡质反光、五官模板化、过强锐化、过度液化瘦脸。",
+  "gaze_distribution": {
+    "front_or_near_front_gaze": 30,
+    "slight_side_body_but_eyes_to_camera": 10,
+    "lookaway_but_clear_face": 5,
+    "shallow_downward_action_but_clear_face": 5
+  },
+  "global_rules": {
+    "pose_rule": "以正脸/近正脸女性写真为主，脸部完整无遮挡；多数画面眼睛看向镜头或接近镜头，呈现被熟人自然记录的轻写真感。允许少量侧身、浅低头、看向窗外或画面外，但核心五官必须清晰。姿态自然舒展，不做夸张媚态、不做标准影楼摆拍、不刻意凹造型。",
+    "light_rule": "每条提示词必须写清光源类型、方向、软硬、阴影和色温；优先使用窗边自然光、阴天漫射光、黄金时刻侧逆光、雨后反射光、室内暖灯、咖啡馆临窗光、便利店荧光灯、路灯等现实光源。光影要符合物理逻辑，面部保留真实明暗层次，不做夸张电影布光。",
+    "realism_rule": "保留真实皮肤纹理、细小瑕疵、衣物褶皱、发丝凌乱和环境细节；手部动作和肢体结构符合真实人体姿态。整体是自然、干净、可用于 GPT-IMG-2 的女人写真提示词，轻写真但不影楼化，不刻意丑化也不过度美化。"
+  },
+  "shots": [
+    {
+      "id": "001",
+      "prompt": "{character_profile}{style_profile}\n\n清晨卧室窗边整理白色窗帘，正面站立，单手轻扶窗帘，眼睛看向镜头，表情刚睡醒般松弛。\n床品自然褶皱、木质床头柜和半杯水在背景中。\n米白棉质开衫内搭白色背心，浅蓝直筒牛仔裤，衣物呈现自然褶皱与真实布料肌理。\n\n清晨薄窗帘漫射光，光线均匀柔软，暗部保留细节，整体清透安静。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。\n整体呈现 soft airy 35mm 女性写真感，白色窗帘扩散自然光，低对比、浅颗粒、肤质真实。",
+      "filename": "001.png",
+      "source": {
+        "scene_id": "scene_001",
+        "outfit_id": "outfit_001",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_011",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "002",
+      "prompt": "{character_profile}{style_profile}\n\n厨房水槽边接温水，身体近正面，一手拿玻璃杯，一手扶台面，嘴角浅笑但不摆拍。\n台面有豆浆杯、水煮蛋、餐具和微乱厨具。\n浅灰针织衫配深蓝牛仔裤，头发自然散落，衣物呈现自然褶皱与真实布料肌理。\n\n左侧窗边柔和自然光侧前方入射，面部明暗过渡细腻，下巴和鼻侧形成浅阴影，肤色干净真实。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "002.png",
+      "source": {
+        "scene_id": "scene_002",
+        "outfit_id": "outfit_002",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_001",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "003",
+      "prompt": "{character_profile}{style_profile}\n\n居家餐桌前吃早餐，端坐抬头看向镜头，手里拿勺子，神情平静满足。\n桌面有吐司、豆浆、纸巾和普通餐边柜。\n奶油色圆领毛衣，黑色直筒裤，棕色平底鞋，衣物呈现自然褶皱与真实布料肌理。\n\n清晨薄窗帘漫射光，光线均匀柔软，暗部保留细节，整体清透安静。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。",
+      "filename": "003.png",
+      "source": {
+        "scene_id": "scene_003",
+        "outfit_id": "outfit_003",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_011",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "004",
+      "prompt": "{character_profile}{style_profile}\n\n阳台绿植旁浇水，微微前倾后抬头，手持小喷壶，五官完整清晰。\n绿植叶片、晾衣架和收纳篮形成生活层次。\n浅绿色棉麻衬衫配米色长裙，衣物呈现自然褶皱与真实布料肌理。\n\n左侧窗边柔和自然光侧前方入射，面部明暗过渡细腻，下巴和鼻侧形成浅阴影，肤色干净真实。\n85mm f/1.8轻写真肖像视角，浅景深但五官锐利，无商业大片压缩感。",
+      "filename": "004.png",
+      "source": {
+        "scene_id": "scene_004",
+        "outfit_id": "outfit_004",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_001",
+        "camera_id": "camera_003"
+      }
+    },
+    {
+      "id": "005",
+      "prompt": "{character_profile}{style_profile}\n\n小区楼栋入口等人，自然站立，重心偏向一侧，双手拿钥匙和手机，正视镜头。\n住宅楼入口、公告栏和门禁机在身后。\n黑色基础长袖T恤配白色短裙，白色运动鞋，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "005.png",
+      "source": {
+        "scene_id": "scene_005",
+        "outfit_id": "outfit_005",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "006",
+      "prompt": "{character_profile}{style_profile}\n\n社区快递柜前取包裹，身体微侧抱着小纸箱，头部转向镜头，表情安静。\n快递柜金属表面轻微反光，旁边停放电动车。\n藏青色长风衣内搭条纹T恤，直筒牛仔裤，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "006.png",
+      "source": {
+        "scene_id": "scene_006",
+        "outfit_id": "outfit_006",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_002",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "007",
+      "prompt": "{character_profile}{style_profile}\n\n公交站牌旁查看路线，靠近站牌站立，手机握在手中，脸部转回镜头。\n路边树影、站牌文字虚化、远处行人模糊。\n深灰连帽卫衣配黑色运动长裤，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "007.png",
+      "source": {
+        "scene_id": "scene_007",
+        "outfit_id": "outfit_007",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_002",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "008",
+      "prompt": "{character_profile}{style_profile}\n\n地铁站台长椅候车，坐姿放松，被呼唤后抬头正视镜头，一手搭在膝盖。\n站台金属墙面、轨道方向和冷白顶灯。\n白色宽松衬衫配米色棉麻长裤，帆布袋放身侧，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "008.png",
+      "source": {
+        "scene_id": "scene_008",
+        "outfit_id": "outfit_008",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "009",
+      "prompt": "{character_profile}{style_profile}\n\n地铁车厢靠门站立，一手扶扶手，另一手拿手机，身体微侧但脸部清晰看向镜头。\n车门玻璃轻微反射，背景乘客虚化。\n浅驼针织背心内搭白色长袖，深色半身裙，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "009.png",
+      "source": {
+        "scene_id": "scene_009",
+        "outfit_id": "outfit_009",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "010",
+      "prompt": "{character_profile}{style_profile}\n\n城市斑马线前等红灯，身体微侧，正面看向镜头，像等红灯时被朋友拍到。\n道路、建筑透视和红绿灯散焦在背景。\n藏蓝薄外套内搭灰色T恤，黑色九分裤，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "010.png",
+      "source": {
+        "scene_id": "scene_010",
+        "outfit_id": "outfit_010",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_002",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "011",
+      "prompt": "{character_profile}{style_profile}\n\n雨后老街巷短暂停步，单手扶透明伞柄但不遮脸，眼神平和看向镜头。\n潮湿地面反光，身后小卖部和居民楼虚化。\n浅粉棉质上衣配浅蓝牛仔裤，衣物呈现自然褶皱与真实布料肌理。\n\n雨后街面反射光加天空漫射光，上方柔光与地面低位补光共同塑造湿润层次。\nKodak Gold 200 胶片质感，暖调、轻微颗粒、自然高光溢出，保留真实肤质。",
+      "filename": "011.png",
+      "source": {
+        "scene_id": "scene_011",
+        "outfit_id": "outfit_011",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_007",
+        "camera_id": "camera_006"
+      }
+    },
+    {
+      "id": "012",
+      "prompt": "{character_profile}{style_profile}\n\n便利店门口拿热饮，靠近玻璃门站立，一手持热饮，一手整理购物袋，脸部朝向镜头。\n门内货架灯光和玻璃反射带夜晚生活感。\n米色长款针织外套内搭白色打底衫，衣物呈现自然褶皱与真实布料肌理。\n\n便利店冷白荧光灯从侧前方照亮，玻璃门带轻微反射，冷光下保留真实肤色。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。",
+      "filename": "012.png",
+      "source": {
+        "scene_id": "scene_012",
+        "outfit_id": "outfit_012",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_006",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "013",
+      "prompt": "{character_profile}{style_profile}\n\n超市水果货架前挑选，一手拿水果，一手扶购物篮，抬头看镜头，专注又松弛。\n水果货架色彩丰富但不过艳，顶部顶灯均匀。\n浅灰宽松家居套装，低饱和运动鞋，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "013.png",
+      "source": {
+        "scene_id": "scene_013",
+        "outfit_id": "outfit_013",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "014",
+      "prompt": "{character_profile}{style_profile}\n\n菜市场摊位前买青菜，手中拿着青菜，脸部转向镜头，神情认真自然。\n塑料筐、价格牌和街边摊位形成市井背景。\n深绿色薄针织衫配米色直筒裤，棕色单肩包，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\nFujifilm Pro 400H 彩色负片质感，低对比、柔和绿色与粉色偏移，细腻胶片颗粒。",
+      "filename": "014.png",
+      "source": {
+        "scene_id": "scene_014",
+        "outfit_id": "outfit_014",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_002",
+        "camera_id": "camera_005"
+      }
+    },
+    {
+      "id": "015",
+      "prompt": "{character_profile}{style_profile}\n\n咖啡馆临窗座位独坐，抬头回应镜头，手中持手机但未查看，神态松弛。\n桌面半杯咖啡、纸巾和随身包，背景客人虚化。\n黑色轻薄羽绒服配灰色围巾，深蓝牛仔裤，衣物呈现自然褶皱与真实布料肌理。\n\n咖啡馆临窗自然光从侧面进入，桌面形成柔和反光，背景暖灯轻微散焦，肤色自然。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。\n整体带 Fujifilm Pro 400H 低对比胶片色彩，咖啡馆窗光柔和，皮肤纹理自然不过修。",
+      "filename": "015.png",
+      "source": {
+        "scene_id": "scene_015",
+        "outfit_id": "outfit_015",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_005",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "016",
+      "prompt": "{character_profile}{style_profile}\n\n小餐馆内等餐，手肘轻搭桌面，正视镜头，体态不僵硬。\n桌面菜单、餐具、水杯，窗外冷光与室内暖光混合。\n奶油色羊毛开衫配浅咖色长裙，衣物呈现自然褶皱与真实布料肌理。\n\n室内暖色台灯叠加少量窗外冷光，脸侧存在轻微色温差，氛围安静但五官清晰。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "016.png",
+      "source": {
+        "scene_id": "scene_016",
+        "outfit_id": "outfit_016",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_004",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "017",
+      "prompt": "{character_profile}{style_profile}\n\n书店书架前翻书，双手捧书，翻页后抬头看镜头，眼神清亮。\n书架纹理清晰，背景安静有纵深。\n白色基础T恤配浅卡其工装裤，做旧帆布鞋，衣物呈现自然褶皱与真实布料肌理。\n\n书店或展厅均匀暖白顶灯，墙面和木质表面反射柔和，画面安静干净。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。",
+      "filename": "017.png",
+      "source": {
+        "scene_id": "scene_017",
+        "outfit_id": "outfit_017",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_010",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "018",
+      "prompt": "{character_profile}{style_profile}\n\n图书馆靠窗整理笔记，身体微微前倾整理本子和水杯，浅笑克制看向镜头。\n窗边桌面文具、书本和柔和光斑。\n浅蓝牛仔外套内搭白色上衣，黑色长裤，衣物呈现自然褶皱与真实布料肌理。\n\n左侧窗边柔和自然光侧前方入射，面部明暗过渡细腻，下巴和鼻侧形成浅阴影，肤色干净真实。\n85mm f/1.8轻写真肖像视角，浅景深但五官锐利，无商业大片压缩感。",
+      "filename": "018.png",
+      "source": {
+        "scene_id": "scene_018",
+        "outfit_id": "outfit_018",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_001",
+        "camera_id": "camera_003"
+      }
+    },
+    {
+      "id": "019",
+      "prompt": "{character_profile}{style_profile}\n\n办公室茶水间接水，一手持马克杯，正面站立，工作间隙短暂看向镜头。\n饮水机、微波炉、便利贴和普通办公顶灯。\n黑色针织上衣配深灰半身裙，平底玛丽珍鞋，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "019.png",
+      "source": {
+        "scene_id": "scene_019",
+        "outfit_id": "outfit_019",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "020",
+      "prompt": "{character_profile}{style_profile}\n\n办公桌旁整理电脑包，双手整理包带，行走中驻足正视镜头。\n桌面笔记本电脑、便签和屏幕反光。\n米色防晒衬衫配浅色休闲短裤，白色运动鞋，衣物呈现自然褶皱与真实布料肌理。\n\n室内暖色台灯叠加少量窗外冷光，脸侧存在轻微色温差，氛围安静但五官清晰。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。",
+      "filename": "020.png",
+      "source": {
+        "scene_id": "scene_020",
+        "outfit_id": "outfit_020",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_004",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "021",
+      "prompt": "{character_profile}{style_profile}\n\n楼宇电梯间等电梯，倚靠墙面，双手自然垂放，手机握于手中，目光平稳，脸部完整清晰，肤质真实。\n电梯金属门形成模糊反光，空间简洁。\n浅棕绒面外套内搭白色针织衫，深色牛仔裤，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "021.png",
+      "source": {
+        "scene_id": "scene_021",
+        "outfit_id": "outfit_021",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "022",
+      "prompt": "{character_profile}{style_profile}\n\n居家洗衣房取衣物，双手捧取洗净衣物，抬头看镜头，专注家务的松弛感。\n洗衣液、收纳篮和紧凑室内空间。\n灰蓝薄款冲锋衣配黑色运动裤，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "022.png",
+      "source": {
+        "scene_id": "scene_022",
+        "outfit_id": "outfit_022",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "023",
+      "prompt": "{character_profile}{style_profile}\n\n客厅沙发旁盘腿整理书，盘腿坐在茶几边，双手整理遥控器和书，抬头看镜头。\n茶几水杯、纸巾和轻微家居杂物。\n白色短袖衬衫配藏蓝A字半裙，简约帆布鞋，衣物呈现自然褶皱与真实布料肌理。\n\n室内暖色台灯叠加少量窗外冷光，脸侧存在轻微色温差，氛围安静但五官清晰。\nFujifilm Pro 400H 彩色负片质感，低对比、柔和绿色与粉色偏移，细腻胶片颗粒。",
+      "filename": "023.png",
+      "source": {
+        "scene_id": "scene_023",
+        "outfit_id": "outfit_023",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_004",
+        "camera_id": "camera_005"
+      }
+    },
+    {
+      "id": "024",
+      "prompt": "{character_profile}{style_profile}\n\n卧室窗边整理床单，双手拉平床单，正面看向镜头，体态轻松。\n床品褶皱、窗帘和普通卧室背景。\n浅灰西装外套内搭白色T恤，直筒牛仔裤，衣物呈现自然褶皱与真实布料肌理。\n\n左侧窗边柔和自然光侧前方入射，面部明暗过渡细腻，下巴和鼻侧形成浅阴影，肤色干净真实。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。",
+      "filename": "024.png",
+      "source": {
+        "scene_id": "scene_024",
+        "outfit_id": "outfit_024",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_001",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "025",
+      "prompt": "{character_profile}{style_profile}\n\n傍晚公园长椅休息，坐在长椅上轻柔看向镜头，手边放水瓶和帆布袋。\n树影落在人物与长椅上，背景绿地虚化。\n黑色棉质连衣裙外搭浅色针织披肩，衣物呈现自然褶皱与真实布料肌理。\n\n傍晚黄金时刻侧逆光，发丝边缘带暖色轮廓光，面部由环境反射光补亮，阴影柔和。\nKodak Gold 200 胶片质感，暖调、轻微颗粒、自然高光溢出，保留真实肤质。\n整体带 Kodak Gold 200 暖调胶片颗粒，傍晚轮廓光包裹发丝，轻写真但不影楼化。",
+      "filename": "025.png",
+      "source": {
+        "scene_id": "scene_025",
+        "outfit_id": "outfit_025",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_003",
+        "camera_id": "camera_006"
+      }
+    },
+    {
+      "id": "026",
+      "prompt": "{character_profile}{style_profile}\n\n河边步道慢行，手扶护栏回头看向镜头，散步途中自然驻足。\n远处居民楼、树木和水面低位柔光。\n米白高领毛衣配深咖色阔腿裤，短靴，衣物呈现自然褶皱与真实布料肌理。\n\n海边或河边开阔天空漫射光，水面低位反光轻轻补亮面部，色温自然偏冷。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "026.png",
+      "source": {
+        "scene_id": "scene_026",
+        "outfit_id": "outfit_026",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_012",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "027",
+      "prompt": "{character_profile}{style_profile}\n\n秋日林间小路行走，正视镜头，面部被柔光均匀照亮，步伐轻松。\n脚下落叶、背景树木柔和虚化。\n浅黄色薄针织衫配白色直筒裤，棕色小包，衣物呈现自然褶皱与真实布料肌理。\n\n傍晚黄金时刻侧逆光，发丝边缘带暖色轮廓光，面部由环境反射光补亮，阴影柔和。\nKodak Gold 200 胶片质感，暖调、轻微颗粒、自然高光溢出，保留真实肤质。",
+      "filename": "027.png",
+      "source": {
+        "scene_id": "scene_027",
+        "outfit_id": "outfit_027",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_003",
+        "camera_id": "camera_006"
+      }
+    },
+    {
+      "id": "028",
+      "prompt": "{character_profile}{style_profile}\n\n冬日小区门口等网约车，双手捧热饮，正面站立看向镜头，安静耐心。\n户外空气偏冷，背景车辆与门卫室虚化。\n深蓝棉麻衬衫外搭短棉服，米色长裤，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "028.png",
+      "source": {
+        "scene_id": "scene_028",
+        "outfit_id": "outfit_028",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_002",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "029",
+      "prompt": "{character_profile}{style_profile}\n\n夏日饮品店窗口买冰饮，身体朝向窗口，拿到冷饮后转头看镜头，满足但克制。\n店内暖光和室外夕光混合，透明杯有反光。\n黑色防水外套配深色长裤，防滑运动鞋，衣物呈现自然褶皱与真实布料肌理。\n\n傍晚黄金时刻侧逆光，发丝边缘带暖色轮廓光，面部由环境反射光补亮，阴影柔和。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "029.png",
+      "source": {
+        "scene_id": "scene_029",
+        "outfit_id": "outfit_029",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_003",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "030",
+      "prompt": "{character_profile}{style_profile}\n\n春日小区花坛旁赏花，双手轻触花叶，脸部转向镜头，体态放松。\n绿植、花卉和居民区背景生活化。\n白色居家T恤配灰色棉质长裤，居家拖鞋，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\n85mm f/1.8轻写真肖像视角，浅景深但五官锐利，无商业大片压缩感。",
+      "filename": "030.png",
+      "source": {
+        "scene_id": "scene_030",
+        "outfit_id": "outfit_030",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_002",
+        "camera_id": "camera_003"
+      }
+    },
+    {
+      "id": "031",
+      "prompt": "{character_profile}{style_profile}\n\n夜间城市街道路灯下行走，手持手机导航，脸部转向镜头，夜间步行的安静感。\n背景店铺灯箱虚化，路面有轻微反光。\n浅紫色宽松卫衣配浅色牛仔裤，帆布鞋，衣物呈现自然褶皱与真实布料肌理。\n\n夜间路灯与店铺灯箱混合光，面部保留暗部细节，背景灯光散焦，有轻微高感噪点。\n高感光夜间手持拍摄质感，轻微噪点，暗部不死黑，脸部细节清楚。\n夜间街拍保持手机直出真实感，轻微高感噪点，脸部清晰不塑料。",
+      "filename": "031.png",
+      "source": {
+        "scene_id": "scene_031",
+        "outfit_id": "outfit_031",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_009",
+        "camera_id": "camera_007"
+      }
+    },
+    {
+      "id": "032",
+      "prompt": "{character_profile}{style_profile}\n\n出租车后排靠窗就坐，靠窗坐着，单手整理发丝，脸部朝向镜头。\n车窗有城市灯光反射，车内偏暗窗外明亮。\n浅绿色棉质衬衫配牛仔半裙，白袜和平底鞋，衣物呈现自然褶皱与真实布料肌理。\n\n夜间路灯与店铺灯箱混合光，面部保留暗部细节，背景灯光散焦，有轻微高感噪点。\n高感光夜间手持拍摄质感，轻微噪点，暗部不死黑，脸部细节清楚。",
+      "filename": "032.png",
+      "source": {
+        "scene_id": "scene_032",
+        "outfit_id": "outfit_032",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_009",
+        "camera_id": "camera_007"
+      }
+    },
+    {
+      "id": "033",
+      "prompt": "{character_profile}{style_profile}\n\n火车站候车厅落座，查看票据后抬头，头部微转正视镜头，神态安静微倦。\n行李箱靠在腿边，远处人群虚化。\n黑色短款棉服配灰色毛线帽，深色牛仔裤，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "033.png",
+      "source": {
+        "scene_id": "scene_033",
+        "outfit_id": "outfit_033",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "034",
+      "prompt": "{character_profile}{style_profile}\n\n普通酒店客房整理行李，身体微侧，双手整理折叠衣物，脸部转向拍摄者。\n床铺摆放衣物和充电器，窗光加床头灯混合。\n米色衬衫裙配细帆布腰带，平底单鞋，衣物呈现自然褶皱与真实布料肌理。\n\n室内暖色台灯叠加少量窗外冷光，脸侧存在轻微色温差，氛围安静但五官清晰。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。",
+      "filename": "034.png",
+      "source": {
+        "scene_id": "scene_034",
+        "outfit_id": "outfit_034",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_004",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "035",
+      "prompt": "{character_profile}{style_profile}\n\n街角自动售货机前扫码，身体朝向机器，手部操作屏幕，抬头正视镜头。\n设备冷光照亮手部与侧脸，周边街道偏暗。\n灰色运动拉链外套内搭白T，黑色瑜伽裤，衣物呈现自然褶皱与真实布料肌理。\n\n便利店冷白荧光灯从侧前方照亮，玻璃门带轻微反射，冷光下保留真实肤色。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "035.png",
+      "source": {
+        "scene_id": "scene_035",
+        "outfit_id": "outfit_035",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_006",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "036",
+      "prompt": "{character_profile}{style_profile}\n\n药店货架前查看药品，身体侧向货架，双手查看药盒标签，脸部转回镜头。\n顶部顶灯照明，货架作为背景。\n浅驼色羊毛大衣内搭黑色针织，直筒裤配围巾，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "036.png",
+      "source": {
+        "scene_id": "scene_036",
+        "outfit_id": "outfit_036",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "037",
+      "prompt": "{character_profile}{style_profile}\n\n理发店镜前整理发丝，身体微侧，双手整理吹干后的头发，镜面有轻微反射。\n店内暖光照明，背景座椅和镜框虚化。\n白色长袖T恤配浅蓝背带裤，帆布鞋，衣物呈现自然褶皱与真实布料肌理。\n\n书店或展厅均匀暖白顶灯，墙面和木质表面反射柔和，画面安静干净。\n50mm f/1.8自然人像镜头，焦点精准锁定眼睛，景深适中，背景柔和虚化。",
+      "filename": "037.png",
+      "source": {
+        "scene_id": "scene_037",
+        "outfit_id": "outfit_037",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_010",
+        "camera_id": "camera_002"
+      }
+    },
+    {
+      "id": "038",
+      "prompt": "{character_profile}{style_profile}\n\n居家门口换鞋，一手扶墙，脸部转回镜头方向，表情平静。\n门口地垫、钥匙盘和狭小玄关空间。\n深红棕针织衫配黑色半裙，短靴，衣物呈现自然褶皱与真实布料肌理。\n\n室内暖色台灯叠加少量窗外冷光，脸侧存在轻微色温差，氛围安静但五官清晰。\nFujifilm Pro 400H 彩色负片质感，低对比、柔和绿色与粉色偏移，细腻胶片颗粒。",
+      "filename": "038.png",
+      "source": {
+        "scene_id": "scene_038",
+        "outfit_id": "outfit_038",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_004",
+        "camera_id": "camera_005"
+      }
+    },
+    {
+      "id": "039",
+      "prompt": "{character_profile}{style_profile}\n\n居民楼梯间上楼途中，一手搭扶手，回身正视镜头，带着上楼途中的片刻出神。\n墙面有生活痕迹，楼梯形成空间纵深。\n浅灰薄西裤配白色棉质背心，外搭蓝色衬衫，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "039.png",
+      "source": {
+        "scene_id": "scene_039",
+        "outfit_id": "outfit_039",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_008",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "040",
+      "prompt": "{character_profile}{style_profile}\n\n商场扶梯旁整理购物小票，双手整理小票，低头后抬头，视线接近镜头。\n扶梯玻璃和金属轻微反光，商场灯光均匀。\n浅卡其短外套内搭灰色连帽衫，黑色直筒裤，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "040.png",
+      "source": {
+        "scene_id": "scene_040",
+        "outfit_id": "outfit_040",
+        "pose_group": "shallow_downward_clear_face",
+        "lighting_id": "light_008",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "041",
+      "prompt": "{character_profile}{style_profile}\n\n健身房休息区系鞋带，坐姿弯腰系鞋带，脸部完整露出，视线偏向镜头侧方。\n身侧摆放水壶和毛巾，顶部顶灯照明。\n米白短袖针织衫配卡其短裙，平底凉鞋，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "041.png",
+      "source": {
+        "scene_id": "scene_041",
+        "outfit_id": "outfit_041",
+        "pose_group": "lookaway_clear_face",
+        "lighting_id": "light_008",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "042",
+      "prompt": "{character_profile}{style_profile}\n\n公共自行车旁调整包带，身体近正面，双手调整包带，视线望向画面外侧。\n路边树影形成前景，自行车排列在身后。\n深灰羊毛衫配浅色围巾，黑色长裤，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "042.png",
+      "source": {
+        "scene_id": "scene_042",
+        "outfit_id": "outfit_042",
+        "pose_group": "lookaway_clear_face",
+        "lighting_id": "light_002",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "043",
+      "prompt": "{character_profile}{style_profile}\n\n社区医院走廊等候，手持挂号单坐着望向身侧，脸部角度不超过三分之二侧脸。\n塑料座椅、冷白顶光和走廊透视。\n白色防晒衣配浅色运动裤，棒球帽握在手中，衣物呈现自然褶皱与真实布料肌理。\n\n普通室内顶灯自上而下，眼下与下巴有浅阴影，光线真实日常不过度修饰。\n手机后置摄像头直出质感，轻微广角无明显畸变，像朋友随手拍下的真实照片。",
+      "filename": "043.png",
+      "source": {
+        "scene_id": "scene_043",
+        "outfit_id": "outfit_043",
+        "pose_group": "lookaway_clear_face",
+        "lighting_id": "light_008",
+        "camera_id": "camera_004"
+      }
+    },
+    {
+      "id": "044",
+      "prompt": "{character_profile}{style_profile}\n\n早餐店门口排队购餐，站立望向路边远处，脸部大部分保持正面，手持手机准备付款。\n店内暖光蒸汽混合街面晨光。\n浅蓝居家开衫内搭白色吊带，棉质长裤，衣物呈现自然褶皱与真实布料肌理。\n\n咖啡馆临窗自然光从侧面进入，桌面形成柔和反光，背景暖灯轻微散焦，肤色自然。\n35mm f/2纪实视角手持拍摄，轻微环境透视，焦点落在脸部，背景保留生活细节。",
+      "filename": "044.png",
+      "source": {
+        "scene_id": "scene_044",
+        "outfit_id": "outfit_044",
+        "pose_group": "lookaway_clear_face",
+        "lighting_id": "light_005",
+        "camera_id": "camera_001"
+      }
+    },
+    {
+      "id": "045",
+      "prompt": "{character_profile}{style_profile}\n\n傍晚社区篮球场边驻足，双手系外套拉链，轻微回头望向身旁之人，脸部完整可见。\n球场灯光加夕光照明，远处人影虚化。\n黑色基础毛衣外搭米色围巾，衣物呈现自然褶皱与真实布料肌理。\n\n傍晚黄金时刻侧逆光，发丝边缘带暖色轮廓光，面部由环境反射光补亮，阴影柔和。\nKodak Gold 200 胶片质感，暖调、轻微颗粒、自然高光溢出，保留真实肤质。",
+      "filename": "045.png",
+      "source": {
+        "scene_id": "scene_045",
+        "outfit_id": "outfit_045",
+        "pose_group": "lookaway_clear_face",
+        "lighting_id": "light_003",
+        "camera_id": "camera_006"
+      }
+    },
+    {
+      "id": "046",
+      "prompt": "{character_profile}{style_profile}\n\n街边便民小摊旁等候，低头看手中小票后浅抬眼，五官清晰，耐心等待。\n路边阴影、人行道和小摊形成市井氛围。\n蓝白细条纹衬衫配宽松牛仔裤，简约手表，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\nFujifilm Pro 400H 彩色负片质感，低对比、柔和绿色与粉色偏移，细腻胶片颗粒。",
+      "filename": "046.png",
+      "source": {
+        "scene_id": "scene_046",
+        "outfit_id": "outfit_046",
+        "pose_group": "shallow_downward_clear_face",
+        "lighting_id": "light_002",
+        "camera_id": "camera_005"
+      }
+    },
+    {
+      "id": "047",
+      "prompt": "{character_profile}{style_profile}\n\n展览馆白墙前看画，身体微侧，单手拿展览册，脸部转向镜头，神情安静。\n白墙、画框和木地板构成干净背景。\n黑色针织短袖配米色长裤，低跟鞋，衣物呈现自然褶皱与真实布料肌理。\n\n书店或展厅均匀暖白顶灯，墙面和木质表面反射柔和，画面安静干净。\n85mm f/1.8轻写真肖像视角，浅景深但五官锐利，无商业大片压缩感。",
+      "filename": "047.png",
+      "source": {
+        "scene_id": "scene_047",
+        "outfit_id": "outfit_047",
+        "pose_group": "slight_side_gaze",
+        "lighting_id": "light_010",
+        "camera_id": "camera_003"
+      }
+    },
+    {
+      "id": "048",
+      "prompt": "{character_profile}{style_profile}\n\n海边栈道栏杆旁站立，一手扶栏杆，发丝被风轻微吹乱，正视镜头。\n远处海面和天空低饱和虚化，栏杆有空间线条。\n白色棉麻衬衫配浅蓝牛仔裤，帆布鞋，衣物呈现自然褶皱与真实布料肌理。\n\n海边或河边开阔天空漫射光，水面低位反光轻轻补亮面部，色温自然偏冷。\nFujifilm Pro 400H 彩色负片质感，低对比、柔和绿色与粉色偏移，细腻胶片颗粒。\n海边开阔漫射光下保留真实发丝和肤色，胶片低对比色彩，画面干净自然。",
+      "filename": "048.png",
+      "source": {
+        "scene_id": "scene_048",
+        "outfit_id": "outfit_048",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_012",
+        "camera_id": "camera_005"
+      }
+    },
+    {
+      "id": "049",
+      "prompt": "{character_profile}{style_profile}\n\n老式居民区墙边拍照，靠近斑驳墙面自然站立，一手整理袖口，眼睛看向镜头。\n墙面纹理、树影和窄巷形成生活化背景。\n咖色针织开衫内搭白背心，黑色直筒裤，衣物呈现自然褶皱与真实布料肌理。\n\n阴天户外漫射光，天空作为大面积柔光箱，面部无强烈高光，色温略冷，皮肤纹理清楚。\nKodak Gold 200 胶片质感，暖调、轻微颗粒、自然高光溢出，保留真实肤质。",
+      "filename": "049.png",
+      "source": {
+        "scene_id": "scene_049",
+        "outfit_id": "outfit_049",
+        "pose_group": "front_gaze",
+        "lighting_id": "light_002",
+        "camera_id": "camera_006"
+      }
+    },
+    {
+      "id": "050",
+      "prompt": "{character_profile}{style_profile}\n\n夜间居家书桌前关台灯，手靠近台灯开关，查看手机后瞬间抬头，脸部完整露出。\n桌面摆放书籍、耳机和水杯，室内偏暗。\n灰色厚卫衣外搭黑色羽绒马甲，运动鞋，衣物呈现自然褶皱与真实布料肌理。\n\n室内暖色台灯叠加少量窗外冷光，脸侧存在轻微色温差，氛围安静但五官清晰。\n高感光夜间手持拍摄质感，轻微噪点，暗部不死黑，脸部细节清楚。",
+      "filename": "050.png",
+      "source": {
+        "scene_id": "scene_050",
+        "outfit_id": "outfit_050",
+        "pose_group": "shallow_downward_clear_face",
+        "lighting_id": "light_004",
+        "camera_id": "camera_007"
+      }
+    }
+  ]
+}
