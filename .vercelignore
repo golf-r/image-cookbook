@@ -1,30 +1,17 @@
 # Files excluded from the Vercel deployment context.
-#
-# Why this exists: the Vercel @vercel/python builder picks up the
-# repo-root requirements.txt when bundling each api/*.py function.
-# That file lists the local dev stack (gradio, pandas, numpy, FastAPI,
-# uvicorn, pillow, websockets), which inflates every function past
-# the 250 MB unzipped serverless limit and breaks deploys.
-#
-# api/generate.py and api/health.py use Python stdlib only, so hiding
-# the root requirements.txt from the build context is safe — the
-# builder finds no dependency manifest and produces a ~1 MB bundle.
-#
-# If a Vercel function ever needs a real package, declare it in
-# api/requirements.txt (which lives inside the deployment context)
-# rather than the root one.
-requirements.txt
+# Keeps the upload small and prevents the builder from discovering
+# Python entrypoints meant for the local stack (which is unrelated
+# to the Vercel demo — Vercel only runs the Svelte 5 PWA frontend
+# plus the api/*.ts edge functions).
 
-# Local dev server and other Python entrypoints that are not part of
-# the Vercel demo. Keeping them out of the bundle shrinks each function
-# even further and avoids any accidental @vercel/python discovery.
+# Local Python server, CLI, and bridges
 api.py
 webui.py
 generate_images.py
 comfyui_bridge.py
+requirements.txt
 
-# Test suites, archived runs, internal docs — none belong in the
-# serverless bundle or the static frontend build.
+# Generated runs, test suites, plans, dev notes
 tests/
 artifacts/runs/
 artifacts/results/
@@ -33,7 +20,7 @@ docs/review-log/
 docs/launch/
 .github/
 
-# Python caches that sometimes sneak in
+# Caches
 __pycache__/
 *.pyc
 .pytest_cache/

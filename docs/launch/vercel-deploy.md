@@ -1,7 +1,7 @@
 # Vercel BYO-key demo — deploy runbook
 
-The code is already wired (see `vercel.json`, `api/generate.py`,
-`api/health.py`, `frontend/src/lib/api/demo.ts`). This runbook covers
+The code is already wired (see `vercel.json`, `api/generate.ts`,
+`api/health.ts`, `frontend/src/lib/api/demo.ts`). This runbook covers
 the human-only steps to take it live.
 
 ## Prerequisites
@@ -105,7 +105,7 @@ git push
   per-IP cap means you'd need 5 000 distinct IPs / day to hit the
   Upstash ceiling — comfortable.
 - The user's OpenAI key travels in the `X-OpenAI-Key` header. Verify
-  on launch day that `api/generate.py` has no `print(user_key)` /
+  on launch day that `api/generate.ts` has no `console.log(userKey)` /
   logging additions and that Vercel's request logs (Dashboard → Logs)
   redact the header (Vercel does this automatically for `Authorization`
   but custom headers may be visible — check before announcing).

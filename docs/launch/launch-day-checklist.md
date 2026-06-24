@@ -123,7 +123,7 @@ Record (paste into a private note, NOT into the repo):
 | Symptom | Response |
 |---|---|
 | Vercel bandwidth alarm | Suspend the project from Vercel dashboard; update README live-demo section to "demo offline due to traffic, clone instead" |
-| OpenAI key abuse via demo (someone scraping) | rate limit is already 10/IP/hr, but consider lowering to 3/hr in `api/generate.py:RATE_LIMIT_PER_HOUR` and redeploying |
+| OpenAI key abuse via demo (someone scraping) | rate limit is already 10/IP/hr, but consider lowering to 3/hr in `api/generate.ts:RATE_LIMIT_PER_HOUR` and redeploying |
 | HN flagged as spam | Email `hn@ycombinator.com` once, politely, asking why; do NOT submit again |
 | Top HN comment is "this is just a wrapper" | Reply once acknowledging the framing is fair; explain the niche value (50 prompts + the schema methodology, not the wrapper); then stop. Don't argue. |
 | Negative consensus on Reddit | Don't delete the post. Reply once to the top critic. Move on. |

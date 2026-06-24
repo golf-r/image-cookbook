@@ -2,8 +2,8 @@
  * Demo-mode API client for the Vercel BYO-key deployment.
  *
  * The OpenAI key never leaves the browser — it ships in the
- * X-OpenAI-Key header on each POST. The Vercel serverless function
- * (`api/generate.py`) forwards it to OpenAI and discards it.
+ * X-OpenAI-Key header on each POST. The Vercel edge function
+ * (`api/generate.ts`) forwards it to OpenAI and discards it.
  *
  * For the local full-stack flow (FastAPI + WebSocket), use
  * `tasks.ts` instead. This module is demo-only.
