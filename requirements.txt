@@ -2,7 +2,7 @@
 # but we keep these for forward-compat with a future httpx migration.
 
 # Gradio single-page WebUI
-gradio>=5.0,<7.0
+gradio>=6.19.0,<7.0
 
 # FastAPI backend (api.py)
 fastapi>=0.110,<1.0
