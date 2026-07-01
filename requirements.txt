@@ -17,4 +17,4 @@ websockets>=12,<15
 # Image post-processing (resize to requested size when upstream returns
 # a different one). Optional at import time — process_item falls back to
 # "no resize" if PIL is missing.
-Pillow>=10.0,<12.0
+Pillow>=12.3.0,<13.0
